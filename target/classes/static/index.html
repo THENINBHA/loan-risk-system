@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan Risk System</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: linear-gradient(135deg, #1d2671, #c33764);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container {
+        display: flex;
+        width: 800px;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    /* Left side */
+    .left {
+        background: linear-gradient(135deg, #1d2671, #c33764);
+        color: white;
+        padding: 40px;
+        width: 50%;
+    }
+
+    .left h1 {
+        margin-bottom: 15px;
+    }
+
+    .left p {
+        font-size: 14px;
+    }
+
+    /* Right side */
+    .right {
+        padding: 40px;
+        width: 50%;
+    }
+
+    .right h2 {
+        margin-bottom: 20px;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #1d2671;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #c33764;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Section -->
+    <div class="left">
+        <h1>Loan Risk System</h1>
+        <p>Check borrower risk instantly using intelligent decision logic.</p>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right">
+        <h2>Check Risk</h2>
+
+        <form action="/loan/apply" method="post">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="number" name="income" placeholder="Income" required>
+            <input type="number" name="loanAmount" placeholder="Loan Amount" required>
+            <input type="number" name="creditScore" placeholder="Credit Score" required>
+            <button type="submit">Check Risk</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
