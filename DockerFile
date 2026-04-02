@@ -1,0 +1,20 @@
+# Use official Java image
+FROM openjdk:17-jdk-slim
+
+# Install Maven
+RUN apt-get update && apt-get install -y maven
+
+# Set working directory
+WORKDIR /app
+
+# Copy all project files
+COPY . .
+
+# Build the project
+RUN mvn clean package -DskipTests
+
+# Expose port (Render uses dynamic port)
+EXPOSE 8080
+
+# Run the application
+CMD ["java", "-jar", "target/loan-risk-system-0.0.1-SNAPSHOT.jar"]
